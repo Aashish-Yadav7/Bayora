@@ -4,6 +4,7 @@
 
 Bayora Systems protects the integrity of adversarial AI safety evaluations by enforcing strict separation between **Red Team attack payloads**, **Blue Team defensive configurations**, and **Target LLM session state** until an authorized **Evaluator** closes the test and releases approved results. Every allowed and denied action produces a tamper-evident, secret-free audit record.
 
+Though My team couldn't make it to the finals but still we think
 ---
 
 ## Architecture & Repository Layout
